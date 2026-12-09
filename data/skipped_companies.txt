@@ -24,7 +24,7 @@ LatentView Analytics (greenhouse/latentview): HTTP 404
 Icertis (greenhouse/icertis): HTTP 404
 Freshworks (greenhouse/freshworks): HTTP 404
 Bizongo (lever/bizongo): HTTP 404
-Slice (lever/sliceit): HTTP 404
+Slice (lever/sliceit): HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)
 Jupiter Money (lever/jupiter): HTTP 404
 Khatabook (greenhouse/khatabook): HTTP 404
 Vedantu (lever/vedantu): HTTP 404
