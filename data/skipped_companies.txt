@@ -109,7 +109,7 @@ Druva Hyderabad (greenhouse/druvahyd): HTTP 404
 Course5 (lever/course5i): HTTP 404
 Straive (lever/straive): HTTP 404
 Indegene (greenhouse/indegene): HTTP 404
-Improzo (lever/improzo): HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)
+Improzo (lever/improzo): HTTP 404
 GSPANN (lever/gspann): HTTP 404
 Onix (lever/onix): HTTP 404
 Persistent Systems (greenhouse/persistent): HTTP 404
